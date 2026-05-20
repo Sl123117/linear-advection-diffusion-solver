@@ -1,0 +1,28 @@
+# Fortran build artifacts
+build/
+*.o
+*.mod
+*.smod
+advect_diff.ex
+
+# Simulation outputs
+*.dat
+simulation_plot.png
+snapshot_*.png
+
+# Python caches and local environments
+__pycache__/
+.pycache/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.matplotlib-cache/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,9 @@
+cfl = 1.2
+kappa = 0.0
+tmax = 2.0
+N = 128
+a = 1.0
+ic_type = 2
+scheme = 3
+# ic_type 2 = Square Wave. scheme 3 = Lax-Wendroff (2nd order).
+save_snapshots = .false.
